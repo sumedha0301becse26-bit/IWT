@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile - Selectors</title>
+  <style>
+    /* Inheritance: children inherit font and color from body */
+    body { font-family: Arial, sans-serif; color: #333; }
+    /* Element selector: specificity 0,0,1 */
+    p { color: blue; font-size: 18px; }
+    /* Class selector: 0,1,0 */
+    .info { color: green; }
+    /* Combined class selector: 0,2,0 */
+    .info.highlight { color: darkorange; font-weight: bold; }
+    /* ID selector: 1,0,0 */
+    #profile { border: 3px solid #1f3a5f; padding: 20px; margin: 30px; }
+    /* Descendant combinator */
+    .card span { background: yellow; }
+    /* Child combinator */
+    #profile > h1 { color: #1f3a5f; }
+    /* Attribute selectors */
+    a[target="_blank"] { color: crimson; }
+    input[type="text"] { display: block; margin-top: 15px;
+                         border: 2px dashed purple; padding: 8px; }
+  </style>
+</head>
+<body>
+  <div id="profile" class="card">
+    <h1>Sumedha Thakur</h1>
+    <p class="info">Roll No: 2610990301</p>
+    <p class="info highlight">Group: G10</p>
+    <p>Course: <span>B.E. CSE</span></p>
+    <a href="https://www.chitkara.edu.in" target="_blank">University</a>
+    <input type="text" value="Attribute selector">
+  </div>
+</body>
+</html>

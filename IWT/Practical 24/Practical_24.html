@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechClub - Mini Project</title>
+  <link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.2/dist/cerulean/bootstrap.min.css">
+  <style>
+    .hero { background: linear-gradient(135deg, #1f3a5f, #2fa4e7); }
+    .hero h1 { color: white; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-dark bg-primary">
+    <div class="container"><a class="navbar-brand" href="#">TechClub</a>
+       <a class="btn btn-light btn-sm" href="#join">Join Now</a></div>
+  </nav>
+  <header class="hero text-center text-white py-5">
+    <h1>Learn. Build. Deploy.</h1>
+    <p class="lead">The student coding community</p>
+  </header>
+  <main class="container my-4">
+    <div class="row g-3 text-center">
+       <div class="col-md-4"><div class="card h-100"><div class="card-body">
+         <h5>HTML5</h5><p>Semantic and accessible
+             structure.</p></div></div></div>
+       <div class="col-md-4"><div class="card h-100"><div class="card-body">
+         <h5>CSS3</h5><p>Custom styling and effects.</p></div></div></div>
+       <div class="col-md-4"><div class="card h-100"><div class="card-body">
+         <h5>Bootstrap</h5><p>Responsive grid and
+             components.</p></div></div></div>
+    </div>
+    <form id="join" class="card card-body mt-4">
+       <h4>Join the Club</h4>
+       <label for="n" class="form-label">Name</label>
+       <input id="n" class="form-control mb-2" required>
+       <label for="e" class="form-label">Email</label>
+       <input id="e" type="email" class="form-control mb-3" required>
+       <button class="btn btn-success">Register</button>
+    </form>
+  </main>
+  <footer class="bg-dark text-white text-center py-2">&copy; 2026
+       TechClub</footer>
+</body>
+</html>

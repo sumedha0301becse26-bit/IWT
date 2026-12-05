@@ -1,0 +1,6 @@
+body { margin: 0; font-family: Arial, sans-serif; text-align: center; }
+header { background: #243b55; color: white; padding: 20px; }
+ul { list-style: none; padding: 0; }
+li { display: inline-block; background: #e3ecf7; margin: 5px;
+     padding: 10px 20px; border-radius: 20px; }
+footer { border-top: 1px solid #ccc; }

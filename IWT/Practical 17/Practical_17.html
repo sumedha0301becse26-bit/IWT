@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Animations</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; }
+    .spin { animation: spin 4s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .row { display: flex; justify-content: center; gap: 30px; margin: 25px;
+          }
+    .card { width: 160px; padding: 35px 10px; background: #cfe8ff;
+             border-radius: 10px; transition: transform 0.4s; }
+    .card:hover { transform: translateY(-10px) scale(1.05); }
+    .tilt { transform: rotate(-8deg); }
+    button { padding: 12px 25px; background: #1f3a5f; color: white;
+              border: 0; transition: background 0.5s; }
+    button:hover { background: #e67e22; }
+    .ball { width: 50px; height: 50px; border-radius: 50%; background: red;
+             margin: 60px auto 20px; animation: bounce 1s infinite
+                 alternate; }
+    @keyframes bounce {
+       from { transform: translateY(0); }
+       to   { transform: translateY(-35px); }
+    }
+  </style>
+</head>
+<body>
+  <h1>Transforms, Transitions and Animations</h1>
+  <img src="logo.png" alt="Star logo" class="spin" width="120">
+  <div class="row">
+    <div class="card">Hover to lift</div>
+    <div class="card tilt">Rotated card</div>
+  </div>
+  <button>Hover Button</button>
+  <div class="ball"></div>
+</body>
+</html>

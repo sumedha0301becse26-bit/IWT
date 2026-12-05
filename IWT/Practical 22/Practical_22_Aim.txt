@@ -1,0 +1,41 @@
+========================================================================================
+PRACTICAL 22: Deployment on GitHub Pages
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Deploy a tested and optimized static website on GitHub Pages. Create and configure the
+  repository, upload the required website files.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - Static website (index.html + style.css) prepared for hosting
+  - Creating a public GitHub repository and uploading files
+  - Settings > Pages > Deploy from a branch (main, / root)
+  - Live URL: https://<username>.github.io/portfolio/
+
+FILES IN THIS FOLDER:
+  - Practical_22.html    : main webpage of this practical
+  - style.css            : external stylesheet linked from the HTML page
+  - Practical_22_Aim.txt : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools, GitHub
+  account and GitHub Pages
+
+PROCEDURE / HOW TO RUN:
+  1. Sign in to github.com and create a public repository, e.g. "portfolio".
+  2. Add file > Upload files: upload index.html and style.css, then commit.
+  3. Settings > Pages > Source: "Deploy from a branch"; branch main, folder / (root),
+     Save.
+  4. After a few minutes open https://<username>.github.io/portfolio/
+  5. Note: GitHub Pages serves index.html as the home page, so rename Practical_22.html
+     to index.html when uploading.
+
+RESULT / CONCLUSION:
+  The practical "Deployment on GitHub Pages" was performed successfully and the expected
+  output was obtained (see the screenshot in the practical file PDF).

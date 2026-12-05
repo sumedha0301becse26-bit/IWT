@@ -1,0 +1,36 @@
+========================================================================================
+PRACTICAL 24: Mini Project: Responsive Website
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap,
+  testing, optimization, and deployment techniques as a mini project.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - Complete responsive website (TechClub) using HTML5, CSS3 and Bootstrap
+  - Navbar, gradient hero section, grid of cards and a registration form
+  - Testing all widths with Device Toolbar and validating HTML
+  - Deployment to GitHub Pages
+
+FILES IN THIS FOLDER:
+  - Practical_24.html    : main webpage of this practical
+  - Practical_24_Aim.txt : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools, Bootstrap 5.3
+  via CDN (internet connection required), GitHub account and GitHub Pages
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_24.html in a web browser.
+  2. Test all widths with the Device Toolbar and validate the HTML.
+  3. Upload to a GitHub repository and enable GitHub Pages.
+
+RESULT / CONCLUSION:
+  The practical "Mini Project: Responsive Website" was performed successfully and the
+  expected output was obtained (see the screenshot in the practical file PDF).

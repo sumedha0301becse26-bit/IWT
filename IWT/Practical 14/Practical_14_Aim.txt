@@ -1,0 +1,34 @@
+========================================================================================
+PRACTICAL 14: Food Menu using CSS Flexbox
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Develop a responsive food menu or product catalogue using CSS Flexbox for alignment,
+  spacing, direction, wrapping, and sizing.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - display: flex on a container
+  - flex-direction, flex-wrap, justify-content, align-items, gap
+  - flex: 1 1 200px (grow, shrink, basis) with max-width
+  - Responsive wrapping of menu items on small screens
+
+FILES IN THIS FOLDER:
+  - Practical_14.html    : main webpage of this practical
+  - Practical_14_Aim.txt : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_14.html in a web browser (double-click it).
+  2. Observe the output and compare it with the screenshot in the practical file PDF.
+
+RESULT / CONCLUSION:
+  The practical "Food Menu using CSS Flexbox" was performed successfully and the
+  expected output was obtained (see the screenshot in the practical file PDF).

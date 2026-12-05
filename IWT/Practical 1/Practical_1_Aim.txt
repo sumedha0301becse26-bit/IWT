@@ -1,0 +1,43 @@
+========================================================================================
+PRACTICAL 1: Client-Server Architecture and HTTP using Developer Tools
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Explain Client–Server Architecture and observe HTTP Requests and Responses using
+  Browser Developer Tools.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - Client-server model: the browser (client) requests, the web server responds
+  - URL, DNS lookup, TCP/TLS connection
+  - HTTP request: request line, headers, optional body; methods GET, POST, PUT, PATCH,
+    DELETE
+  - HTTP response: status line, headers, body; status code classes 1xx-5xx
+  - Browser Developer Tools (F12) > Network tab: Headers, Response/Preview, Timing
+
+FILES IN THIS FOLDER:
+  - Practical_1.html     : main webpage of this practical
+  - Practical_1_Aim.txt  : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_1.html (or any website) in Chrome.
+  2. Press F12 (or Ctrl+Shift+I) and select the Network tab.
+  3. Reload the page with Ctrl+R and click a request in the list.
+  4. Under Headers note the Request URL, Method, Status Code, Request and Response
+     Headers.
+  5. Use the Response/Preview tab for the returned content and the Timing tab for time
+     taken.
+  6. To serve it from a local server: run  python -m http.server 8765  in this folder
+     and open http://localhost:8765/Practical_1.html
+
+RESULT / CONCLUSION:
+  The client-server model was studied, and the structure of HTTP requests and responses
+  and the method of inspecting them in Developer Tools were understood.

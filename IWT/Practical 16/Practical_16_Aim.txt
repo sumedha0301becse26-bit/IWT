@@ -1,0 +1,35 @@
+========================================================================================
+PRACTICAL 16: Pseudo-classes and Pseudo-elements
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements
+  ::before and ::after to insert decorative or functional content without modifying
+  HTML.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - Pseudo-classes: :first-child, :last-child, :nth-child(even), :link, :visited,
+    :hover, :active
+  - Pseudo-elements: ::before, ::after, ::first-line
+  - content property to insert decorative text/symbols without changing HTML
+
+FILES IN THIS FOLDER:
+  - Practical_16.html    : main webpage of this practical
+  - Practical_16_Aim.txt : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_16.html in a web browser (double-click it).
+  2. Observe the output and compare it with the screenshot in the practical file PDF.
+
+RESULT / CONCLUSION:
+  The practical "Pseudo-classes and Pseudo-elements" was performed successfully and the
+  expected output was obtained (see the screenshot in the practical file PDF).

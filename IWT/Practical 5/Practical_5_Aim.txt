@@ -1,0 +1,41 @@
+========================================================================================
+PRACTICAL 5: College Event Page with Image, Audio and Video
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Create a college event webpage incorporating images, audio, and video using
+  appropriate HTML5 elements and attributes.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - <figure> and <figcaption> with <img> (src, alt, width)
+  - <audio controls> with <source type="audio/mpeg">
+  - <video controls poster> with multiple <source> formats (MP4, WebM)
+  - Fallback text for browsers without media support
+  - Responsive media using max-width: 100%
+
+FILES IN THIS FOLDER:
+  - Practical_5.html     : main webpage of this practical
+  - banner.jpg           : event banner image
+  - poster.jpg           : video poster image
+  - promo.mp4            : promo video (MP4)
+  - promo.webm           : promo video (WebM)
+  - theme.mp3            : event theme audio
+  - Practical_5_Aim.txt  : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_5.html in a web browser (double-click it).
+  2. Observe the output and compare it with the screenshot in the practical file PDF.
+
+RESULT / CONCLUSION:
+  The practical "College Event Page with Image, Audio and Video" was performed
+  successfully and the expected output was obtained (see the screenshot in the practical
+  file PDF).

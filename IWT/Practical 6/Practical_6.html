@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px 40px; }
+    fieldset { margin-bottom: 12px; }
+    label { display: inline-block; margin: 5px 0; }
+    input, select, textarea { padding: 5px; }
+    button { padding: 8px 20px; margin-right: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Student Registration Portal</h1>
+  <form action="#" method="post">
+    <fieldset>
+       <legend>Personal Details</legend>
+       <label for="name">Full Name:</label>
+       <input type="text" id="name" name="name"><br>
+       <label for="pass">Password:</label>
+       <input type="password" id="pass" name="pass"><br>
+       Gender:
+       <label><input type="radio" name="gender" value="f"> Female</label>
+       <label><input type="radio" name="gender" value="m"> Male</label>
+    </fieldset>
+    <fieldset>
+       <legend>Course Details</legend>
+       <label for="branch">Branch:</label>
+       <select id="branch" name="branch">
+         <option>Computer Science</option>
+         <option>Electronics</option>
+         <option>Mechanical</option>
+       </select><br>
+       Skills:
+       <label><input type="checkbox" name="skill" value="c"> C</label>
+       <label><input type="checkbox" name="skill" value="py"> Python</label>
+       <label><input type="checkbox" name="skill" value="web">
+           Web</label><br>
+       <label for="addr">Address:</label><br>
+       <textarea id="addr" name="addr" rows="3" cols="40"></textarea>
+    </fieldset>
+    <button type="submit">Register</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,34 @@
+========================================================================================
+PRACTICAL 13: Product Card Layout using CSS Box Model
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Design a product/service card layout using margins, padding, borders, backgrounds,
+  width, height, and the CSS box-sizing property.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - CSS box model: content, padding, border, margin
+  - width and height of cards
+  - box-sizing: border-box
+  - Backgrounds, border-radius and inline-block layout for product cards
+
+FILES IN THIS FOLDER:
+  - Practical_13.html    : main webpage of this practical
+  - Practical_13_Aim.txt : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_13.html in a web browser (double-click it).
+  2. Observe the output and compare it with the screenshot in the practical file PDF.
+
+RESULT / CONCLUSION:
+  The practical "Product Card Layout using CSS Box Model" was performed successfully and
+  the expected output was obtained (see the screenshot in the practical file PDF).

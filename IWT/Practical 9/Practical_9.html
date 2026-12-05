@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #eef2f7; }
+    nav { background: #1f3a5f; padding: 14px; }
+    nav a { color: white; margin-right: 20px; text-decoration: none; }
+    .card { background: white; margin: 15px; padding: 5px 20px 12px; }
+    input, textarea { display: block; width: 95%; padding: 8px;
+                       margin: 5px 0 12px; }
+    .btn { background: #1f3a5f; color: white; padding: 8px 18px; }
+    .success { background: #d4edda; color: #155724; padding: 10px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a> <a href="#courses">Courses</a>
+    <a href="#support">Support</a>
+  </nav>
+  <section id="home" class="card">
+    <h1>Welcome to the Student Portal</h1>
+    <p>View courses, check notices and send queries.</p>
+  </section>
+  <section id="courses" class="card">
+    <h2>My Courses</h2>
+    <p>Web Technologies <a class="btn" href="#support">Ask a doubt</a></p>
+  </section>
+  <section id="support" class="card">
+    <h2>Support Form</h2>
+    <form id="query">
+       <label for="n">Name</label>
+       <input id="n" required>
+       <label for="m">Message</label>
+       <textarea id="m" rows="3" required></textarea>
+       <button class="btn" type="submit">Send</button>
+    </form>
+    <p id="msg" role="status"></p>
+  </section>
+  <script>
+    const form = document.getElementById("query");
+    form.onsubmit = (e) => {
+       e.preventDefault();
+       const msg = document.getElementById("msg");
+       msg.textContent = "Success! Your query has been submitted.";
+       msg.className = "success";
+       form.reset();
+    };
+  </script>
+</body>
+</html>

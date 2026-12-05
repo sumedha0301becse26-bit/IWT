@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validated Registration</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px 40px; }
+    fieldset { margin-bottom: 12px; }
+    label { display: inline-block; margin: 5px 0; }
+    input, select, textarea { padding: 5px; }
+    button { padding: 8px 20px; margin-right: 10px; }
+    input:not([type=checkbox]):valid   { border: 2px solid green; }
+    input:not([type=checkbox]):invalid { border: 2px solid red; }
+  </style>
+</head>
+<body>
+  <h1>Registration Form with Validation</h1>
+  <form action="#" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" required minlength="3" maxlength="30">
+    <br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" required>
+    <br>
+    <label for="phone">Mobile (10 digits):</label>
+    <input type="tel" id="phone" pattern="[0-9]{10}" required>
+    <br>
+    <label for="age">Age (16-30):</label>
+    <input type="number" id="age" min="16" max="30" required>
+    <br>
+    <label for="pass">Password (8-16 characters):</label>
+    <input type="password" id="pass" minlength="8" maxlength="16" required>
+    <br>
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" max="2010-12-31" required>
+    <br>
+    <label><input type="checkbox" required> I accept the terms</label>
+    <br>
+    <button type="submit">Submit</button>
+  </form>
+  <p>Green border = valid input, red border = invalid input.</p>
+</body>
+</html>

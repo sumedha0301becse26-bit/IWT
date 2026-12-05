@@ -1,0 +1,5 @@
+body { font-family: Georgia, serif; margin: 30px; font-size: 16px; }
+h2 { color: #006400; text-transform: uppercase; letter-spacing: 2px; }
+.note { background-color: rgb(255, 245, 200); padding: 1em;
+        width: 80%; }
+#last { color: hsl(280, 60%, 40%); font-weight: bold; }

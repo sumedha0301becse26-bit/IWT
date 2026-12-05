@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; font-size: 18px;
+            color: #111; background: #fff; }
+    nav a { margin-right: 20px; color: #003d99; }
+    img { max-width: 100%; height: auto; }
+    label, input, small { display: block; margin-top: 8px; }
+    input { width: 90%; padding: 8px; font-size: 16px; }
+    button { margin-top: 12px; padding: 10px 20px; font-size: 16px; }
+    :focus-visible { outline: 3px solid #ff8c00; }
+    .skip { position: absolute; left: -999px; }
+    .skip:focus { position: static; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header><h1>Accessible Student Portal</h1></header>
+  <nav aria-label="Main menu">
+    <a href="#main">Home</a> <a href="#contact">Contact</a>
+  </nav>
+  <main id="main" tabindex="-1">
+    <img src="campus.jpg" width="500"
+          alt="Illustration of a college building with a green lawn">
+    <section id="contact" aria-labelledby="ch">
+       <h2 id="ch">Contact Form</h2>
+       <form action="#">
+         <label for="nm">Full name (required)</label>
+         <input id="nm" type="text" autocomplete="name" required>
+         <label for="em">Email address (required)</label>
+         <input id="em" type="email" autocomplete="email"
+                aria-describedby="hint" required>
+         <small id="hint">Example: student@example.com</small>
+         <button type="submit">Submit form</button>
+       </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Student Portal</p></footer>
+</body>
+</html>

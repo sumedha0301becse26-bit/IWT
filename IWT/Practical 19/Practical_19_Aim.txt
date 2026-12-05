@@ -1,0 +1,36 @@
+========================================================================================
+PRACTICAL 19: Student Portal Interface using Bootstrap
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Build a student portal interface using Bootstrap Navbar, responsive navigation, forms,
+  buttons, cards, and grid components.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - Bootstrap Navbar with navbar-expand-md and collapse toggler (responsive navigation)
+  - Grid layout with cards (.card, .card-body, .card-title)
+  - Buttons (.btn-primary, .btn-success)
+  - Bootstrap form controls (.form-label, .form-control)
+  - bootstrap.bundle.min.js for the collapse behaviour
+
+FILES IN THIS FOLDER:
+  - Practical_19.html    : main webpage of this practical
+  - Practical_19_Aim.txt : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools, Bootstrap 5.3
+  via CDN (internet connection required)
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_19.html in a web browser (double-click it).
+  2. Observe the output and compare it with the screenshot in the practical file PDF.
+
+RESULT / CONCLUSION:
+  The practical "Student Portal Interface using Bootstrap" was performed successfully
+  and the expected output was obtained (see the screenshot in the practical file PDF).

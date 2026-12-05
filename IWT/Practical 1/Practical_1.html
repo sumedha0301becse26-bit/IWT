@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client-Server Architecture and HTTP</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px 40px; line-height: 1.5; }
+    h1 { color: #1f3a5f; }
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #999; padding: 6px 12px; text-align: left; }
+    pre { background: #f3f3f3; padding: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Client-Server Architecture and HTTP</h1>
+  <p>A <strong>client</strong> (web browser) sends a request and a
+     <strong>server</strong> (Apache, Nginx, etc.) returns a response over HTTP/HTTPS.</p>
+
+  <h2>Request-Response Cycle</h2>
+  <ol>
+    <li>The user types a URL in the browser.</li>
+    <li>DNS converts the domain name into an IP address.</li>
+    <li>The browser connects to the server (TCP, plus TLS for HTTPS).</li>
+    <li>The browser sends an HTTP request.</li>
+    <li>The server processes it and returns an HTTP response.</li>
+    <li>The browser renders the HTML and requests linked CSS, JavaScript and images.</li>
+  </ol>
+
+  <h2>HTTP Methods</h2>
+  <table>
+    <tr><th>Method</th><th>Purpose</th></tr>
+    <tr><td>GET</td><td>Retrieve data</td></tr>
+    <tr><td>POST</td><td>Submit data</td></tr>
+    <tr><td>PUT</td><td>Replace data</td></tr>
+    <tr><td>PATCH</td><td>Partly update data</td></tr>
+    <tr><td>DELETE</td><td>Remove data</td></tr>
+  </table>
+
+  <h2>Status Codes</h2>
+  <ul>
+    <li>1xx: Informational</li>
+    <li>2xx: Success (200 OK, 201 Created)</li>
+    <li>3xx: Redirection (301 Moved Permanently, 304 Not Modified)</li>
+    <li>4xx: Client error (400 Bad Request, 404 Not Found)</li>
+    <li>5xx: Server error (500 Internal Server Error)</li>
+  </ul>
+
+  <h2>Sample Request and Response</h2>
+<pre>GET /index.html HTTP/1.1
+Host: localhost:8765
+User-Agent: curl/8.5.0
+Accept: */*
+
+HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.13.18
+Content-Type: text/html
+Content-Length: 559</pre>
+
+  <h2>Observe it yourself</h2>
+  <p>Press <b>F12</b>, open the <b>Network</b> tab and reload this page (Ctrl + R).
+     Click the request to see its Headers, Response and Timing.</p>
+</body>
+</html>

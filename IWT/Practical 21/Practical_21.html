@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Optimised Event Page</title>
+  <style>
+    body{font-family:Arial,sans-serif;text-align:center;margin:15px}
+    .gallery{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+    img,video{max-width:100%;height:auto}
+    .gallery img{width:340px;object-fit:cover}
+  </style>
+</head>
+<body>
+  <h1>College Cultural Event</h1>
+  <div class="gallery">
+    <picture>
+       <source srcset="banner.webp" type="image/webp">
+       <img src="banner.jpg" alt="Event banner" width="600" height="220">
+    </picture>
+    <img src="campus.jpg" alt="Campus" width="500" height="250"
+          loading="lazy">
+  </div>
+  <video controls preload="none" poster="poster.jpg" width="480"
+       height="270">
+    <source src="promo.mp4" type="video/mp4">
+    <source src="promo.webm" type="video/webm">
+  </video>
+</body>
+</html>

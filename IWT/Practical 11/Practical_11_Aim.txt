@@ -1,0 +1,38 @@
+========================================================================================
+PRACTICAL 11: Inline, Internal and External CSS
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Create a webpage and style it using inline, internal, and external CSS, demonstrating
+  selectors, colors, units, typography, and basic text styling.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - Inline CSS using the style attribute
+  - Internal CSS inside <style>
+  - External CSS linked with <link rel="stylesheet" href="style.css">
+  - Element, class and ID selectors
+  - Colours: names, hex, rgb(), hsl(); units: px, pt, em, rem, %
+  - Typography: font-family, font-size, font-style, line-height, text-indent, letter-
+    spacing, text-transform
+
+FILES IN THIS FOLDER:
+  - Practical_11.html    : main webpage of this practical
+  - style.css            : external stylesheet linked from the HTML page
+  - Practical_11_Aim.txt : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_11.html in a web browser (double-click it).
+  2. Observe the output and compare it with the screenshot in the practical file PDF.
+
+RESULT / CONCLUSION:
+  The practical "Inline, Internal and External CSS" was performed successfully and the
+  expected output was obtained (see the screenshot in the practical file PDF).

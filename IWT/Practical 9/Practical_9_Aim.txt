@@ -1,0 +1,36 @@
+========================================================================================
+PRACTICAL 9: Student Portal with UI/UX Principles
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Create a college/student portal webpage with a well-organized navigation menu, clearly
+  structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX
+  principles to ensure that the interface is intuitive, consistent, and easy to
+  navigate.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - Consistent navigation bar and card-based content sections
+  - Clear call-to-action buttons and a support form
+  - Feedback message shown with JavaScript after submit (role="status")
+  - UI/UX principles: consistency, visibility, feedback, simplicity
+
+FILES IN THIS FOLDER:
+  - Practical_9.html     : main webpage of this practical
+  - Practical_9_Aim.txt  : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_9.html in a web browser (double-click it).
+  2. Observe the output and compare it with the screenshot in the practical file PDF.
+
+RESULT / CONCLUSION:
+  The practical "Student Portal with UI/UX Principles" was performed successfully and
+  the expected output was obtained (see the screenshot in the practical file PDF).

@@ -1,0 +1,37 @@
+========================================================================================
+PRACTICAL 15: Responsive News Portal using Media Queries
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  A news portal needs to work across mobile phones, tablets, and desktops. Create a
+  responsive webpage using viewport units, relative units, breakpoints, and media
+  queries.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - Viewport meta tag
+  - Viewport units (vh, vw) and relative units (rem, em, fr)
+  - CSS Grid columns
+  - Media queries with breakpoints: 600px (tablet, 2 columns) and 900px (desktop, 3
+    columns)
+  - Mobile-first design (1 column by default)
+
+FILES IN THIS FOLDER:
+  - Practical_15.html    : main webpage of this practical
+  - Practical_15_Aim.txt : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_15.html in a web browser (double-click it).
+  2. Observe the output and compare it with the screenshot in the practical file PDF.
+
+RESULT / CONCLUSION:
+  The practical "Responsive News Portal using Media Queries" was performed successfully
+  and the expected output was obtained (see the screenshot in the practical file PDF).

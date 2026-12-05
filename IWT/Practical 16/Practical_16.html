@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo Classes and Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; font-size: 18px; }
+    /* Pseudo-classes */
+    li:first-child { color: red; }
+    li:last-child { color: blue; }
+    li:nth-child(even) { background: #eee; }
+    a:link { color: green; }
+    a:visited { color: purple; }
+    button:hover { background: orange; }
+    button:active { transform: scale(0.95); }
+    /* Pseudo-elements */
+    h1::before { content: "\2605 "; color: gold; }
+    h1::after { content: " \2605"; color: gold; }
+    .note::before { content: "NOTE: "; font-weight: bold; color: crimson; }
+    .note::first-line { letter-spacing: 1px; }
+    a::after { content: " \2192"; }
+  </style>
+</head>
+<body>
+  <h1>Subjects</h1>
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>Bootstrap</li>
+    <li>JavaScript</li>
+  </ul>
+  <p class="note">This text receives a label from ::before.</p>
+  <a href="https://developer.mozilla.org">Learn more</a>
+  <br><br>
+  <button>Hover over me</button>
+</body>
+</html>

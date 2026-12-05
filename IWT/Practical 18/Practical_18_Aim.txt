@@ -1,0 +1,35 @@
+========================================================================================
+PRACTICAL 18: Bootstrap Grid System and Utility Classes
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Develop a Web Page Layout using Bootstrap Grid System and Utility Classes
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - Bootstrap 5 via CDN (Bootswatch Cerulean theme)
+  - .container, .row, .col-12, .col-md-4, .col-8, .col-4 grid classes
+  - Gutters (g-3) and responsive breakpoints
+  - Utility classes: spacing (p-, m-), colours (bg-, text-), d-flex, justify-content-
+    between, shadow, rounded, badge, fw-bold, fst-italic
+
+FILES IN THIS FOLDER:
+  - Practical_18.html    : main webpage of this practical
+  - Practical_18_Aim.txt : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools, Bootstrap 5.3
+  via CDN (internet connection required)
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_18.html in a web browser (double-click it).
+  2. Observe the output and compare it with the screenshot in the practical file PDF.
+
+RESULT / CONCLUSION:
+  The practical "Bootstrap Grid System and Utility Classes" was performed successfully
+  and the expected output was obtained (see the screenshot in the practical file PDF).

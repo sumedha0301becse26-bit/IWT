@@ -1,0 +1,46 @@
+========================================================================================
+PRACTICAL 21: Compatibility Testing and Optimisation
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  A responsive college event webpage contains multiple images, CSS files, and media
+  resources. Test the webpage on different browsers and screen sizes, identify
+  compatibility issues, and optimize its images, CSS, and media resources to improve
+  loading performance.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - Cross-browser testing in Chrome, Firefox and Edge
+  - Device Toolbar (Ctrl+Shift+M) for different screen sizes
+  - <picture> with WebP source and JPG fallback (banner 12,090 bytes -> 7,594 bytes)
+  - loading="lazy" for images, preload="none" for video, width/height to avoid layout
+    shift
+  - Minified CSS and Lighthouse performance check
+
+FILES IN THIS FOLDER:
+  - Practical_21.html    : main webpage of this practical
+  - banner.jpg           : event banner image
+  - banner.webp          : optimised WebP version of the banner
+  - campus.jpg           : campus image
+  - poster.jpg           : video poster image
+  - promo.mp4            : promo video (MP4)
+  - promo.webm           : promo video (WebM)
+  - Practical_21_Aim.txt : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools, Firefox,
+  Edge, Lighthouse
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_21.html in Chrome, Firefox and Edge and compare the layout.
+  2. Use the Device Toolbar (Ctrl+Shift+M) to test mobile, tablet and desktop widths.
+  3. Run Lighthouse (DevTools > Lighthouse) to check performance.
+
+RESULT / CONCLUSION:
+  The practical "Compatibility Testing and Optimisation" was performed successfully and
+  the expected output was obtained (see the screenshot in the practical file PDF).

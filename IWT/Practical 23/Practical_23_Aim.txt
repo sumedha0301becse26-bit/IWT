@@ -1,0 +1,40 @@
+========================================================================================
+PRACTICAL 23: Website Maintenance
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Perform maintenance of the deployed website by updating webpage content, checking and
+  correcting broken links, validating HTML and CSS, and verifying accessibility and
+  responsive behavior across different screen sizes.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - Updating content and committing changes to the repository
+  - Checking and correcting broken links
+  - Validating HTML and CSS with W3C validators
+  - Accessibility check with Lighthouse; aria-label on navigation
+  - Responsive check with a 500px media query
+
+FILES IN THIS FOLDER:
+  - Practical_23.html    : main webpage of this practical
+  - Practical_23_Aim.txt : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools, W3C HTML and
+  CSS validators, GitHub account and GitHub Pages
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_23.html in a web browser.
+  2. Update the content and commit the changes to the repository.
+  3. Click every link and correct broken ones.
+  4. Validate HTML and CSS using the W3C validators.
+  5. Check accessibility with Lighthouse and test mobile and desktop widths.
+
+RESULT / CONCLUSION:
+  The practical "Website Maintenance" was performed successfully and the expected output
+  was obtained (see the screenshot in the practical file PDF).

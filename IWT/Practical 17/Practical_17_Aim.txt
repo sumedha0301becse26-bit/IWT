@@ -1,0 +1,35 @@
+========================================================================================
+PRACTICAL 17: CSS Transforms, Transitions and Animations
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Develop a website by applying CSS transforms, transitions, and keyframe animations to
+  images, buttons, cards, and other interface elements.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - CSS transforms: rotate(), translateY(), scale()
+  - CSS transitions on transform and background
+  - @keyframes animations: spin (infinite rotation) and bounce (alternate)
+  - Hover effects on cards and buttons
+
+FILES IN THIS FOLDER:
+  - Practical_17.html    : main webpage of this practical
+  - logo.png             : logo image used for the spin animation
+  - Practical_17_Aim.txt : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_17.html in a web browser (double-click it).
+  2. Observe the output and compare it with the screenshot in the practical file PDF.
+
+RESULT / CONCLUSION:
+  The practical "CSS Transforms, Transitions and Animations" was performed successfully
+  and the expected output was obtained (see the screenshot in the practical file PDF).

@@ -1,0 +1,37 @@
+========================================================================================
+PRACTICAL 2: HTML5 Personal Profile Webpage
+========================================================================================
+Student   : Sumedha Thakur
+Roll No.  : 2610990301
+Group     : G10, Sem: 1st, BE (CSE)
+Subject   : Introduction to Web Technologies (26CSE0106)
+Submitted to: Dr. Abhishek Khanna, Associate Professor, CSE
+Chitkara University, Punjab
+
+AIM:
+  Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document
+  structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+CONCEPTS / TAGS / PROPERTIES USED:
+  - HTML5 document structure: <!DOCTYPE html>, <html lang>, <head>, <meta charset>,
+    viewport, <title>, <body>
+  - Headings <h1>-<h3> and paragraphs <p>
+  - Text formatting: <strong>, <em>, <b>, <u>, <mark>, <sub>, <sup>, <small>, <del>,
+    <ins>, <br>, <hr>
+  - HTML comments <!-- -->
+  - Hyperlinks <a href> with target="_blank"
+
+FILES IN THIS FOLDER:
+  - Practical_2.html     : main webpage of this practical
+  - Practical_2_Aim.txt  : this file (aim and details of the practical)
+
+SOFTWARE / TOOLS:
+  Text editor (VS Code), web browser (Google Chrome) with Developer Tools
+
+PROCEDURE / HOW TO RUN:
+  1. Open Practical_2.html in a web browser (double-click it).
+  2. Observe the output and compare it with the screenshot in the practical file PDF.
+
+RESULT / CONCLUSION:
+  The practical "HTML5 Personal Profile Webpage" was performed successfully and the
+  expected output was obtained (see the screenshot in the practical file PDF).
